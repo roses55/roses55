@@ -3,4 +3,4 @@ User-agent: *
 Allow: /
 Disallow:
 
-Sitemap: sitemap.xml
+Sitemap: https://tdw.8btm.com/sitemap.xml
